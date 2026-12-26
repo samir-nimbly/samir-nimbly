@@ -1,5 +1,10 @@
-Hey, I'm Samir 👋
+## Mohammed Samir
 
-I build AI products at [Nimbly](https://hellonimbly.com/). These days that's mostly [Nimbly AI](https://gonimbly.ai/), which helps shops and restaurants see what's really going on in their stores.
+Senior full-stack engineer in Bengaluru, building AI products at
+[Nimbly](https://hellonimbly.com/) and [Nimbly AI](https://gonimbly.ai/).
 
-This is my work account, so most of it is private. The rest of me is over at [@samirsaji](https://github.com/samirsaji).
+**Stack:** TypeScript, Python, Go, React, React Native, Next.js, Node.js,
+FastAPI, MongoDB, PostgreSQL, AWS
+
+This is my work account. My personal one is
+[@samirsaji](https://github.com/samirsaji).
