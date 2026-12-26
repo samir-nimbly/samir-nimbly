@@ -1,3 +1,5 @@
-Hi, I'm Mohammed Samir, a senior full-stack engineer at [Nimbly](https://hellonimbly.com/).
+Hey, I'm Samir 👋
 
-This is my work account. My personal one is [@samirsaji](https://github.com/samirsaji).
+I build AI products at [Nimbly](https://hellonimbly.com/). These days that's mostly [Nimbly AI](https://gonimbly.ai/), which helps shops and restaurants see what's really going on in their stores.
+
+This is my work account, so most of it is private. The rest of me is over at [@samirsaji](https://github.com/samirsaji).
