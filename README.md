@@ -1,6 +1,6 @@
 ## Mohammed Samir
 
-Senior full-stack engineer in Bengaluru, building AI products at
+Senior full-stack engineer in Bengaluru (remote), building AI products at
 [Nimbly](https://hellonimbly.com/) and [Nimbly AI](https://gonimbly.ai/).
 
 **Stack:** TypeScript, Python, Go, React, React Native, Next.js, Node.js,
